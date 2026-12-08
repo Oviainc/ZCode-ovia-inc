@@ -1,4 +1,4 @@
-> **Ovia Inc fork** — We maintain this fork of [zai-org/ZCode](https://github.com/zai-org/ZCode), Z.ai's coding agent harness — powerful, intelligent, extensible. We evaluate coding-agent harnesses for the development workflows we run and set up for clients. Upstream credit: Z.ai. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+> **Ovia Inc fork**, We maintain this fork of [zai-org/ZCode](https://github.com/zai-org/ZCode), Z.ai's coding agent harness, powerful, intelligent, extensible. We evaluate coding-agent harnesses for the development workflows we run and set up for clients. Upstream credit: Z.ai. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
 
  # ZCode
 
